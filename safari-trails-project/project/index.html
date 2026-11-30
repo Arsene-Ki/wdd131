@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Arsene Kitemba">
+  <meta name="description" content="Plan a Tanzania safari with Safari Trails Tanzania: compare parks, find the best month to travel, and get tips for your first trip.">
+  <title>Safari Trails Tanzania | Plan Your Tanzania Safari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/shared.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="48">
+        <span>Safari Trails Tanzania</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="parks.html">Parks</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Your Tanzania travel guide</p>
+          <h1>Plan your Tanzania safari with confidence</h1>
+          <p>Safari Trails Tanzania helps first-time visitors choose the right park, pick the best month to travel, and arrive prepared.</p>
+          <div class="actions">
+            <a class="button button-gold" href="#finder">Find the best month</a>
+            <a class="button button-ghost" href="parks.html">Browse the parks</a>
+          </div>
+        </div>
+        <img src="images/hero.svg" alt="Illustration of acacia trees and a herd of animals on the savanna at sunset" width="1200" height="500">
+      </div>
+    </section>
+
+    <section class="section container" id="finder" aria-labelledby="finder-title">
+      <h2 id="finder-title">When should you go?</h2>
+      <p>The seasons change what you will see. Pick the month you are thinking about and we will suggest where to look.</p>
+      <div class="panel">
+        <label for="month">Travel month</label>
+        <select id="month" name="month"></select>
+        <div id="season-result" class="result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="start-title">
+      <h2 id="start-title">Start with these three</h2>
+      <p>If this is your first trip, these destinations give you a wide taste of northern Tanzania.</p>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/serengeti.svg" alt="Illustration of a herd crossing open grassland under acacia trees at sunset" width="600" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Serengeti National Park</h3>
+            <p>Endless grassland and the Great Migration, the best-known wildlife show in Africa.</p>
+            <a href="parks.html#park-serengeti">Explore the Serengeti</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/ngorongoro.svg" alt="Illustration of green crater walls surrounding a grassy floor with a small lake" width="600" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Ngorongoro Conservation Area</h3>
+            <p>A huge volcanic crater where wildlife viewing is good all year round.</p>
+            <a href="parks.html#park-ngorongoro">Explore Ngorongoro</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/kilimanjaro.svg" alt="Illustration of a snow-capped mountain rising above green foothills and clouds" width="600" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Kilimanjaro National Park</h3>
+            <p>Africa's highest mountain, for travelers who would rather trek than drive.</p>
+            <a href="parks.html#park-kilimanjaro">Explore Kilimanjaro</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="tips-title">
+      <h2 id="tips-title">Before you go</h2>
+      <ul class="tips">
+        <li><strong>Pack layers.</strong> Early game drives can feel cool, while afternoons are warm.</li>
+        <li><strong>Bring binoculars.</strong> Animals are often at a distance, and a zoom lens helps with photos.</li>
+        <li><strong>Check entry rules.</strong> Visa and health requirements change, so confirm them with official government sources before you book.</li>
+        <li><strong>Ask a doctor.</strong> A travel clinic can advise you on vaccinations and malaria prevention.</li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <div class="cta">
+        <h2>Still have questions?</h2>
+        <p>Tell us when you want to travel and what you hope to see.</p>
+        <a class="button button-gold" href="contact.html">Ask about your trip</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Arsene Kitemba. Safari Trails Tanzania is a course project.</p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

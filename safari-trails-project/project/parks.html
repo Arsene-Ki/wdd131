@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Arsene Kitemba">
+  <meta name="description" content="Explore Tanzania's top safari destinations, from the Serengeti and Ngorongoro Crater to Kilimanjaro, and save your favorites to a trip list.">
+  <title>Parks and Mountains | Safari Trails Tanzania</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/shared.js" defer></script>
+  <script src="scripts/parks.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="48">
+        <span>Safari Trails Tanzania</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="parks.html" aria-current="page">Parks</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-intro">
+      <h1>Parks and mountains</h1>
+      <p>Five of northern Tanzania's best-known destinations. Filter them by what you hope to see, and save your favorites to a trip list.</p>
+    </div>
+
+    <section class="section container" aria-labelledby="destinations-title">
+      <h2 id="destinations-title">Destinations</h2>
+      <div id="filters" class="chip-row" role="group" aria-label="Filter destinations by interest"></div>
+      <p id="result-count" class="count" aria-live="polite"></p>
+      <div id="park-list" class="card-grid"></div>
+    </section>
+
+    <section class="section container" aria-labelledby="trip-title">
+      <h2 id="trip-title">My trip list</h2>
+      <div class="panel">
+        <div id="trip-list" aria-live="polite"></div>
+        <div class="actions">
+          <button id="clear-trip" type="button" class="button">Clear my list</button>
+          <a class="button button-gold" href="contact.html">Ask about these places</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="seasons-title">
+      <h2 id="seasons-title">Seasons at a glance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>When to visit northern Tanzania</caption>
+          <thead>
+            <tr>
+              <th scope="col">Season</th>
+              <th scope="col">Months</th>
+              <th scope="col">What to expect</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Dry season</th>
+              <td>June to October</td>
+              <td>Clear skies and pleasant weather. Wildlife gathers near water, and the Serengeti's river crossings take place.</td>
+            </tr>
+            <tr>
+              <th scope="row">Wet season</th>
+              <td>November to May</td>
+              <td>Green scenery. Calving peaks in February on the southern Serengeti plains, and April and May are quieter at Ngorongoro.</td>
+            </tr>
+            <tr>
+              <th scope="row">Kilimanjaro dry windows</th>
+              <td>January to March and June to October</td>
+              <td>The best months to climb the mountain.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Arsene Kitemba. Safari Trails Tanzania is a course project.</p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
